@@ -15,6 +15,13 @@ export function About() {
 
   const experience = [
     {
+      role: "Production Department Head",
+      company: "Micro Innovate",
+      period: "2026",
+      description:
+        "Managed production processes, supervised operators, and improved workflow efficiency while maintaining quality standards",
+    },
+    {
       role: "THEATRE Website",
       company: "Personal Project",
       period: "2026",
